@@ -2568,19 +2568,6 @@ input, select, textarea {
 				width: 100%;
 			}
 
-			.image.fit.fixed{
-				display: block;
-				margin: 0 0 2em 0;
-				height: 68%;
-				overflow: hidden;
-				position: relative;
-			}
-			.image.fit.fixed img {
-				max-height: 100%;
-				object-fit:cover;
-				overflow: hidden;
-				position: relative;
-			}
 
 			.image.fit .capbr{
 				position: absolute;
@@ -3883,16 +3870,9 @@ input, select, textarea {
 	.image.left, .image.right {
 		max-width: 100%;
 		float: none;
-		margin-bottom: 3em;
+		margin: 0 0 2em 0;
 		}
 
-		.image.fit.fixed{
-				display: block;
-				margin: 0 0 2em 0;
-				height: 80%;
-				overflow: hidden;
-				position: relative;
-			}
 
 		/* Basic */
 
@@ -4290,3 +4270,83 @@ input, select, textarea {
 	color: #5db8fe;
 	font-weight: 700 !important;
 }
+
+/* Figure layouts */
+
+	/* Text beside a figure */
+	.media {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 45%;
+		gap: 2em;
+		align-items: center;
+		margin-bottom: 2em;
+	}
+
+		.media.narrow {
+			grid-template-columns: minmax(0, 1fr) 35%;
+		}
+
+		.media.reverse {
+			grid-template-columns: 50% minmax(0, 1fr);
+		}
+
+		.media > div > p:last-child {
+			margin-bottom: 0;
+		}
+
+	/* Row of figures */
+	.figures {
+		display: grid;
+		align-items: start;
+		gap: 1em;
+		margin-bottom: 2em;
+	}
+
+		.figures.two {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.figures.three {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+
+		/* Column widths follow each plot's shape, so all four are the same height */
+		.figures.fits {
+			grid-template-columns: 1.12fr 0.98fr 1.12fr 0.96fr;
+		}
+
+		.figures.centered {
+			max-width: 75%;
+			margin-left: auto;
+			margin-right: auto;
+		}
+
+		.figures.photos img {
+			aspect-ratio: 16 / 9;
+			object-fit: cover;
+		}
+
+	.image.fit img {
+		height: auto;
+	}
+
+	.media .figures, .media .image, .figures .image {
+		margin: 0;
+	}
+
+	@media screen and (max-width: 736px) {
+
+		.media, .media.narrow, .media.reverse,
+		.figures.three, .figures.two.centered {
+			grid-template-columns: minmax(0, 1fr);
+		}
+
+		.figures.fits {
+			grid-template-columns: 1.12fr 0.97fr;
+		}
+
+		.figures.centered {
+			max-width: 100%;
+		}
+
+	}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="322" viewBox="0 0 640 430" role="img" aria-labelledby="title" font-family="Roboto, Helvetica, Arial, sans-serif">
+	<title id="title">Deuterium and tritium fuse into helium-4 (3.5 MeV) and a neutron (14.1 MeV)</title>
+	<defs>
+		<radialGradient id="p" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc0a8"/><stop offset="0.45" stop-color="#fe855d"/><stop offset="1" stop-color="#b94f2c"/></radialGradient>
+		<radialGradient id="n" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#c4e5ff"/><stop offset="0.45" stop-color="#5db8fe"/><stop offset="1" stop-color="#2873ad"/></radialGradient>
+		<radialGradient id="glow"><stop offset="0" stop-color="#ffffff"/><stop offset="0.2" stop-color="#ffe3b8" stop-opacity="0.95"/><stop offset="0.5" stop-color="#fe855d" stop-opacity="0.5"/><stop offset="1" stop-color="#fe855d" stop-opacity="0"/></radialGradient>
+		<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#77bbd4"/></marker>
+	</defs>
+	<rect width="640" height="430" rx="6" fill="#1c1d26"/>
+
+	<!-- Reaction -->
+	<circle cx="305" cy="192" r="78" fill="url(#glow)"/>
+	<g stroke="#77bbd4" stroke-width="3" fill="none" marker-end="url(#a)">
+		<path d="M155 104L246 158"/>
+		<path d="M155 280L246 226"/>
+		<path d="M364 158L478 92"/>
+		<path d="M364 226L442 270"/>
+	</g>
+	<text x="305" y="300" fill="#ffffff" font-size="22" text-anchor="middle">Fusion</text>
+
+	<!-- Deuterium -->
+	<circle cx="117" cy="84" r="21" fill="url(#n)"/><circle cx="83" cy="84" r="21" fill="url(#p)"/>
+	<text x="100" y="136" fill="#ffffff" font-size="22" text-anchor="middle">Deuterium</text>
+
+	<!-- Tritium -->
+	<circle cx="83" cy="302" r="21" fill="url(#n)"/><circle cx="117" cy="302" r="21" fill="url(#n)"/><circle cx="100" cy="274" r="21" fill="url(#p)"/>
+	<text x="100" y="354" fill="#ffffff" font-size="22" text-anchor="middle">Tritium</text>
+
+	<!-- Neutron -->
+	<circle cx="520" cy="72" r="21" fill="url(#n)"/>
+	<text x="520" y="124" fill="#ffffff" font-size="22" text-anchor="middle">Neutron</text>
+	<text x="520" y="150" fill="#5db8fe" font-size="22" text-anchor="middle">14.1 MeV</text>
+
+	<!-- Helium-4 -->
+	<circle cx="503" cy="266" r="21" fill="url(#n)"/><circle cx="537" cy="266" r="21" fill="url(#p)"/><circle cx="503" cy="300" r="21" fill="url(#p)"/><circle cx="537" cy="300" r="21" fill="url(#n)"/>
+	<text x="520" y="354" fill="#ffffff" font-size="22" text-anchor="middle">Helium-4</text>
+	<text x="520" y="380" fill="#fe855d" font-size="22" text-anchor="middle">3.5 MeV</text>
+
+	<!-- Key -->
+	<circle cx="232" cy="398" r="8" fill="url(#p)"/><text x="247" y="404" fill="#c7c9d1" font-size="18" text-anchor="start">Proton</text>
+	<circle cx="328" cy="398" r="8" fill="url(#n)"/><text x="343" y="404" fill="#c7c9d1" font-size="18" text-anchor="start">Neutron</text>
+</svg>
