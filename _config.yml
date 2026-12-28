@@ -1,0 +1,8 @@
+title: Stephen McKay
+url: https://sjmckay.github.io
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

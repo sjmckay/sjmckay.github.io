@@ -1,5 +1,5 @@
 @import url("fontawesome-all.min.css");
-@import url("https://fonts.googleapis.com/css?family=Roboto:100,300,100italic,300italic");
+@import url("https://fonts.googleapis.com/css?family=Roboto:100,300,400,700,100italic,300italic");
 
 /*
 	Landed by HTML5 UP
@@ -3393,7 +3393,7 @@ input, select, textarea {
 /* Dropotron */
 
 	.dropotron {
-		background: rgba(51, 39, 43, 0.965);
+		background: rgba(39, 40, 51, 0.965);
 		border-radius: 4px;
 		box-shadow: 0 0.075em 0.35em 0 rgba(0, 0, 0, 0.125);
 		list-style: none;
@@ -3479,7 +3479,7 @@ input, select, textarea {
 			position: absolute;
 			right: 1em;
 			top: 0;
-			font-weight: 1000;
+			font-weight: 400;
 		}
 
 			#header nav ul {
@@ -3498,6 +3498,10 @@ input, select, textarea {
 						height: inherit;
 						line-height: inherit;
 						outline: 0;
+					}
+
+					#header nav ul li a:focus-visible {
+						outline: 2px solid #77bbd4;
 					}
 
 						#header nav ul li a.button, #header nav ul li span.button {
@@ -4280,9 +4284,9 @@ input, select, textarea {
 
 .colortext {
 	color: #fe855d;
-	font-weight: 999 !important;
+	font-weight: 700 !important;
 }
 .colortext.alt{
-	color: #3a72ff; /* #5db8fe; */
-	font-weight: 999 !important;
+	color: #5db8fe;
+	font-weight: 700 !important;
 }
