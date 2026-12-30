@@ -571,10 +571,10 @@ input, select, textarea {
 		}
 
 		body.landing:before {
-			-moz-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.25s ease-in-out forwards !important;
-			-webkit-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.25s ease-in-out forwards !important;
-			-ms-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.25s ease-in-out forwards !important;
-			animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.25s ease-in-out forwards !important;
+			-moz-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.2s ease-in-out forwards !important;
+			-webkit-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.2s ease-in-out forwards !important;
+			-ms-animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.2s ease-in-out forwards !important;
+			animation: spinner-show 1.5s 1 0.25s ease forwards, spinner-hide 0.2s ease-in-out forwards !important;
 			-moz-transform-origin: 50% 50%;
 			-webkit-transform-origin: 50% 50%;
 			-ms-transform-origin: 50% 50%;
@@ -597,10 +597,10 @@ input, select, textarea {
 		}
 
 		body.landing:after {
-			-moz-animation: overlay-hide 0.75s ease-in forwards !important;
-			-webkit-animation: overlay-hide 0.75s ease-in forwards !important;
-			-ms-animation: overlay-hide 0.75s ease-in forwards !important;
-			animation: overlay-hide 0.75s ease-in forwards !important;
+			-moz-animation: overlay-hide 0.6s ease-in forwards !important;
+			-webkit-animation: overlay-hide 0.6s ease-in forwards !important;
+			-ms-animation: overlay-hide 0.6s ease-in forwards !important;
+			animation: overlay-hide 0.6s ease-in forwards !important;
 			background: #1c1d26;
 			content: '';
 			display: block;
@@ -3137,10 +3137,10 @@ input, select, textarea {
 			-webkit-transform: translate(0,0);
 			-ms-transform: translate(0,0);
 			transform: translate(0,0);
-			-moz-transition: -moz-transform 1s ease, opacity 1s ease;
-			-webkit-transition: -webkit-transform 1s ease, opacity 1s ease;
-			-ms-transition: -ms-transform 1s ease, opacity 1s ease;
-			transition: transform 1s ease, opacity 1s ease;
+			-moz-transition: -moz-transform 0.8s ease, opacity 0.8s ease;
+			-webkit-transition: -webkit-transform 0.8s ease, opacity 0.8s ease;
+			-ms-transition: -ms-transform 0.8s ease, opacity 0.8s ease;
+			transition: transform 0.8s ease, opacity 0.8s ease;
 			background: rgba(23, 24, 32, 0.95);
 			border-style: solid;
 			opacity: 1;
@@ -3153,14 +3153,14 @@ input, select, textarea {
 			-webkit-transform: translate(0,0);
 			-ms-transform: translate(0,0);
 			transform: translate(0,0);
-			-moz-transition: -moz-transform 0.75s ease, opacity 1s ease-in;
-			-webkit-transition: -webkit-transform 0.75s ease, opacity 1s ease-in;
-			-ms-transition: -ms-transform 0.75s ease, opacity 1s ease-in;
-			transition: transform 0.75s ease, opacity 1s ease-in;
-			-moz-transition-delay: 0.5s;
-			-webkit-transition-delay: 0.5s;
-			-ms-transition-delay: 0.5s;
-			transition-delay: 0.5s;
+			-moz-transition: -moz-transform 0.6s ease, opacity 0.8s ease-in;
+			-webkit-transition: -webkit-transform 0.6s ease, opacity 0.8s ease-in;
+			-ms-transition: -ms-transform 0.6s ease, opacity 0.8s ease-in;
+			transition: transform 0.6s ease, opacity 0.8s ease-in;
+			-moz-transition-delay: 0.4s;
+			-webkit-transition-delay: 0.4s;
+			-ms-transition-delay: 0.4s;
+			transition-delay: 0.4s;
 			opacity: 1;
 		}
 
@@ -3361,10 +3361,10 @@ input, select, textarea {
 			-webkit-transform: translate(0,0);
 			-ms-transform: translate(0,0);
 			transform: translate(0,0);
-			-moz-transition: -moz-transform 1s ease, opacity 1s ease;
-			-webkit-transition: -webkit-transform 1s ease, opacity 1s ease;
-			-ms-transition: -ms-transform 1s ease, opacity 1s ease;
-			transition: transform 1s ease, opacity 1s ease;
+			-moz-transition: -moz-transform 0.8s ease, opacity 0.8s ease;
+			-webkit-transition: -webkit-transform 0.8s ease, opacity 0.8s ease;
+			-ms-transition: -ms-transform 0.8s ease, opacity 0.8s ease;
+			transition: transform 0.8s ease, opacity 0.8s ease;
 			opacity: 1;
 		}
 
@@ -3381,10 +3381,10 @@ input, select, textarea {
 			-webkit-transform: translate(0,0);
 			-ms-transform: translate(0,0);
 			transform: translate(0,0);
-			-moz-transition: -moz-transform 1s ease, opacity 1s ease;
-			-webkit-transition: -webkit-transform 1s ease, opacity 1s ease;
-			-ms-transition: -ms-transform 1s ease, opacity 1s ease;
-			transition: transform 1s ease, opacity 1s ease;
+			-moz-transition: -moz-transform 0.8s ease, opacity 0.8s ease;
+			-webkit-transition: -webkit-transform 0.8s ease, opacity 0.8s ease;
+			-ms-transition: -ms-transform 0.8s ease, opacity 0.8s ease;
+			transition: transform 0.8s ease, opacity 0.8s ease;
 			opacity: 1;
 		}
 
@@ -3397,10 +3397,10 @@ input, select, textarea {
 		}
 
 		.wrapper.fade > .container {
-			-moz-transition: opacity 1s ease;
-			-webkit-transition: opacity 1s ease;
-			-ms-transition: opacity 1s ease;
-			transition: opacity 1s ease;
+			-moz-transition: opacity 0.8s ease;
+			-webkit-transition: opacity 0.8s ease;
+			-ms-transition: opacity 0.8s ease;
+			transition: opacity 0.8s ease;
 			opacity: 1;
 		}
 
